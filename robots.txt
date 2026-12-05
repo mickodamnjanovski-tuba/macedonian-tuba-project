@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://macedoniantubaproject.com/sitemap.xml
