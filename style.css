@@ -254,3 +254,11 @@ html[lang="mk"] .about .lead{font-size:clamp(18px,1.65vw,22px);line-height:1.6}
  html[lang="mk"] .about-grid div p{font-size:15px;line-height:1.75}
 }
 @media(max-width:900px){html[lang="mk"] .about .about-grid p{text-align:start}}
+
+/* MK mobile project: justified paragraphs, compact spacing. */
+@media(max-width:900px){
+ html[lang="mk"] .about .about-grid{gap:24px;align-items:start}
+ html[lang="mk"] .about .about-grid p{text-align:justify;text-justify:inter-word;text-align-last:start;hyphens:auto}
+ html[lang="mk"] .about .lead{font-size:18px;line-height:1.6;margin:0}
+ html[lang="mk"] .about .about-grid div p{font-size:15px;line-height:1.7}
+}
