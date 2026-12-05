@@ -242,3 +242,6 @@ html{scroll-padding-top:70px}
 /* Macedonian Cyrillic: OpenType MKD localization, only on the MK page. */
 html[lang="mk"] body{font-family:'Noto Sans',Arial,sans-serif;font-language-override:"MKD";font-feature-settings:"locl" 1}
 html[lang="mk"] h1,html[lang="mk"] h2,html[lang="mk"] h3,html[lang="mk"] .lead{font-family:'Noto Serif',Georgia,serif;font-language-override:"MKD";font-feature-settings:"locl" 1}
+
+/* Justify both project text columns in both languages */
+.about .about-grid p { text-align: justify; text-justify: inter-word; }
