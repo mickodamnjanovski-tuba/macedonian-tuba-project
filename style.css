@@ -245,3 +245,12 @@ html[lang="mk"] h1,html[lang="mk"] h2,html[lang="mk"] h3,html[lang="mk"] .lead{f
 
 /* Justify both project text columns in both languages */
 .about .about-grid p { text-align: justify; text-justify: inter-word; }
+
+/* MK project section: tighter justified typesetting */
+html[lang="mk"] .about .about-grid p{hyphens:auto;text-align:justify;text-align-last:start}
+html[lang="mk"] .about .lead{font-size:clamp(18px,1.65vw,22px);line-height:1.6}
+@media(min-width:901px){
+ html[lang="mk"] .about-grid{grid-template-columns:minmax(0,1.12fr) minmax(0,1fr);gap:4%;align-items:start}
+ html[lang="mk"] .about-grid div p{font-size:15px;line-height:1.75}
+}
+@media(max-width:900px){html[lang="mk"] .about .about-grid p{text-align:start}}
